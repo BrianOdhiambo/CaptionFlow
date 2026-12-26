@@ -1,0 +1,13 @@
+{
+  "name": "captionflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live captions for a room, from the browser's speech recognition. A pre-alpha technology probe.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node test/transcript-test.mjs && node test/segmenter-test.mjs",
+    "test:e2e": "node test/page-e2e.mjs",
+    "test:whisper": "node test/whisper-e2e.mjs"
+  }
+}
